@@ -26,3 +26,6 @@ public/uploads/
 public/assets/
 public/apidocs/
 #db/data/*.json
+
+# Claude Code
+.claude/
